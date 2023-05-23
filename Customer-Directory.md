@@ -4,4 +4,4 @@ create table with links
 | --- | --- |
 | [[0001]] | Cloning, Networking |
 | [[0002]] | Hardware, Software |
-| [[0003]] | Hardware, Software |
+| [[0003]] | Software |
